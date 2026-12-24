@@ -5,7 +5,6 @@ title: Resume help for internationally trained engineers
 seo-title: "Resume Help for Software Engineers Moving to Canada & the US"
 description: "A senior software engineer and CDI Certified Resume Analyst with 400+ reviews explains why strong engineers get filtered out of North American hiring, and how to fix the positioning."
 faq: true
-offers: true
 ---
 
 <div class="shell">
@@ -139,42 +138,33 @@ offers: true
     <p>
       So I built <a href="{{ site.brand.product-url }}">HireDoc</a> to run my review
       process as an interview. It asks about your work the way I would, pulls out
-      the impact you forgot to mention, and rebuilds your experience around it
-      &mdash; at a price that works whether or not you want me personally in the
-      loop.
+      the impact you forgot to mention, and rebuilds your experience around it.
+      It is now part of one offer, together with two 1:1 calls with me.
     </p>
   </section>
 
   <div class="tiers">
     <div class="tier">
-      <h3>Diagnostic quiz</h3>
+      <h3>Free video training</h3>
       <p class="price">Free</p>
       <ul>
-        <li>Three minutes, no signup</li>
-        <li>Scored against how recruiters screen</li>
-        <li>The one gap costing you callbacks</li>
+        <li>Why recruiters in Canada may be passing over your resume</li>
+        <li>What a recruiter needs to see when they scan it</li>
+        <li>What to fix before you apply again</li>
       </ul>
-      <a class="btn btn-ghost" href="{{ site.brand.quiz-url }}">Get my free score</a>
+      <a class="btn btn-ghost" href="{{ site.brand.training-url }}">Watch the free training</a>
     </div>
     <div class="tier is-featured">
-      <h3>HireDoc self-serve</h3>
-      <p class="price">$49</p>
+      <h3>{{ site.brand.offer-name }}</h3>
+      <p class="price">{{ site.brand.offer-price }}</p>
       <ul>
-        <li>Full interview-based rewrite</li>
-        <li>Impact surfaced from your actual work</li>
-        <li>ATS-safe structure</li>
+        <li>A resume process built around your international experience</li>
+        <li>Access to the HireDoc tool</li>
+        <li>Two 1:1 calls with me</li>
+        <li>The Interview Playbook</li>
+        <li>One payment, no subscription</li>
       </ul>
-      <a class="btn" href="{{ site.brand.product-url }}">Rebuild my resume</a>
-    </div>
-    <div class="tier">
-      <h3>With analyst review</h3>
-      <p class="price">$70</p>
-      <ul>
-        <li>Everything in self-serve</li>
-        <li>Async video review from an analyst</li>
-        <li>Positioning notes specific to your target roles</li>
-      </ul>
-      <a class="btn btn-ghost" href="{{ site.brand.product-url }}">Get a human read</a>
+      <a class="btn" href="{{ site.brand.offer-url }}">Rebuild my resume</a>
     </div>
   </div>
 
@@ -182,28 +172,28 @@ offers: true
     <h2 class="prose">Common questions</h2>
     <div class="faq">
       {%- comment -%}
-        Answers may contain <a href="QUIZ_URL"> / <a href="HIREDOC_URL"> tokens.
+        Answers may contain TRAINING_URL, OFFER_URL and HIREDOC_URL tokens.
         Resolving them here rather than storing real URLs in _data/faq.yml keeps
-        _config.yml the single source for both. schema.html strips the tags back
+        _config.yml the single source for them. schema.html strips the tags back
         out, so the JSON-LD answer stays clean prose.
       {%- endcomment -%}
       {%- for item in site.data.faq %}
       <details{% if forloop.first %} open{% endif %}>
         <summary>{{ item.question }}</summary>
-        <p>{{ item.answer | strip_newlines | replace: 'QUIZ_URL', site.brand.quiz-url | replace: 'HIREDOC_URL', site.brand.product-url }}</p>
+        <p>{{ item.answer | strip_newlines | replace: 'TRAINING_URL', site.brand.training-url | replace: 'OFFER_URL', site.brand.offer-url | replace: 'HIREDOC_URL', site.brand.product-url }}</p>
       </details>
       {%- endfor %}
     </div>
   </section>
 
   <div class="band">
-    <h2>Start with the free diagnostic</h2>
+    <h2>Start with the free training</h2>
     <p>
-      Before you pay anyone anything, find out where you actually stand. Three
-      minutes, and you&rsquo;ll know which part of your resume is doing the damage.
+      Before you pay anyone anything, watch the free video training and see
+      what may be holding your resume back.
     </p>
     <div class="btn-row">
-      <a class="btn" href="{{ site.brand.quiz-url }}">Score my resume &mdash; free</a>
+      <a class="btn" href="{{ site.brand.training-url }}">Watch the free training</a>
       <a class="btn btn-ghost" href="mailto:{{ site.author.email }}">Ask me a question first</a>
     </div>
   </div>
