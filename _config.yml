@@ -39,10 +39,14 @@ brand:
   resumes-reviewed: "400"
   # Social proof under the footer follow button. Round down and update
   # occasionally; leave blank to hide the line entirely.
-  linkedin-followers: "6,400+"
+  linkedin-followers: "10,000+"
   product-name: "HireDoc"
   product-url: "https://hiredoc.co"
-  quiz-url: "https://mohammad-danish-npboaynr.scoreapp.com"
+  # The free video training (sign-up page) and the paid offer.
+  training-url: "https://hiredoc.co/free-training"
+  offer-url: "https://hiredoc.co/offer"
+  offer-name: "The New Immigrant Resume Structure"
+  offer-price: "$199"
   # Public resume, hosted on Google Drive so it can be swapped without a site
   # rebuild — replace the file in Drive and every link here stays correct.
   # This is the direct-download form of the URL; the /file/d/<id>/view form
@@ -61,9 +65,9 @@ navbar-links:
   Writing: "https://medium.com/@mdanishs"
 
 # Primary call to action, rendered as a button in the nav.
-# Points at brand.quiz-url unless you set an explicit `url:` here.
+# Points at brand.training-url unless you set an explicit `url:` here.
 navbar-cta:
-  label: "Take the quiz"
+  label: "Free training"
 
 # ---------------------------------------------------------------------------
 # Social links (also emitted as sameAs in Person schema)

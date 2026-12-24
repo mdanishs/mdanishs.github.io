@@ -13,8 +13,14 @@
 # Never paste a URL directly — use one of these tokens and the template swaps
 # in the value from _config.yml, so the URL keeps a single source of truth:
 #
-#   QUIZ_URL     -> site.brand.quiz-url
+#   TRAINING_URL -> site.brand.training-url
+#   OFFER_URL    -> site.brand.offer-url
 #   HIREDOC_URL  -> site.brand.product-url
+#
+# Use these for the offer too, so a new price is changed in one place:
+#
+#   OFFER_NAME   -> site.brand.offer-name
+#   OFFER_PRICE  -> site.brand.offer-price
 #
 # Write the sentence so it still reads correctly once the tags are stripped.
 
@@ -55,8 +61,8 @@
     reformatting or paraphrasing what is already on your resume, it interviews
     you about your work to surface impact you left out — scale, ownership,
     architecture, and measurable outcomes — then rewrites your experience around
-    that. It costs $49 for the self-serve version, or $70 with an asynchronous
-    video review from a resume analyst.
+    that. Access to HireDoc is included in OFFER_NAME,
+    which costs OFFER_PRICE once.
 
 - question: "Does rewriting a resume actually get more interviews?"
   answer: >
@@ -80,11 +86,12 @@
 
 - question: "How much does a resume review cost?"
   answer: >
-    <a href="HIREDOC_URL">HireDoc</a> is $49 for the self-serve interview-based rewrite, and $70 for the
-    version that includes an asynchronous video review from a resume analyst.
-    There is also a <a href="QUIZ_URL">free three-minute diagnostic quiz</a>
-    that scores your current resume against how North American recruiters
-    screen, so you can see where you stand before paying for anything.
+    <a href="OFFER_URL">OFFER_NAME</a> costs OFFER_PRICE. It is one payment, not a
+    subscription. It includes the resume process, access to the HireDoc tool, two
+    1:1 calls with Mohammad Danish Siddiqui, and an interview playbook. There is
+    also a <a href="TRAINING_URL">free video training</a> that shows why
+    recruiters in Canada may be passing over your resume, so you can learn what
+    to fix before paying for anything.
 
 - question: "What technologies does Danish work with as an engineer?"
   answer: >
