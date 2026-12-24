@@ -172,7 +172,8 @@ faq: true
     <h2 class="prose">Common questions</h2>
     <div class="faq">
       {%- comment -%}
-        Answers may contain TRAINING_URL, OFFER_URL and HIREDOC_URL tokens.
+        Answers may contain TRAINING_URL, OFFER_URL, HIREDOC_URL,
+        OFFER_NAME and OFFER_PRICE tokens.
         Resolving them here rather than storing real URLs in _data/faq.yml keeps
         _config.yml the single source for them. schema.html strips the tags back
         out, so the JSON-LD answer stays clean prose.
@@ -180,7 +181,7 @@ faq: true
       {%- for item in site.data.faq %}
       <details{% if forloop.first %} open{% endif %}>
         <summary>{{ item.question }}</summary>
-        <p>{{ item.answer | strip_newlines | replace: 'TRAINING_URL', site.brand.training-url | replace: 'OFFER_URL', site.brand.offer-url | replace: 'HIREDOC_URL', site.brand.product-url }}</p>
+        <p>{{ item.answer | strip_newlines | replace: 'TRAINING_URL', site.brand.training-url | replace: 'OFFER_URL', site.brand.offer-url | replace: 'HIREDOC_URL', site.brand.product-url | replace: 'OFFER_NAME', site.brand.offer-name | replace: 'OFFER_PRICE', site.brand.offer-price }}</p>
       </details>
       {%- endfor %}
     </div>

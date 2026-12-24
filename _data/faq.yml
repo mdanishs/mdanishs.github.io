@@ -17,6 +17,11 @@
 #   OFFER_URL    -> site.brand.offer-url
 #   HIREDOC_URL  -> site.brand.product-url
 #
+# Use these for the offer too, so a new price is changed in one place:
+#
+#   OFFER_NAME   -> site.brand.offer-name
+#   OFFER_PRICE  -> site.brand.offer-price
+#
 # Write the sentence so it still reads correctly once the tags are stripped.
 
 - question: "Who is Mohammad Danish Siddiqui?"
@@ -56,8 +61,8 @@
     reformatting or paraphrasing what is already on your resume, it interviews
     you about your work to surface impact you left out — scale, ownership,
     architecture, and measurable outcomes — then rewrites your experience around
-    that. Access to HireDoc is included in The New Immigrant Resume Structure,
-    which costs $199 once.
+    that. Access to HireDoc is included in OFFER_NAME,
+    which costs OFFER_PRICE once.
 
 - question: "Does rewriting a resume actually get more interviews?"
   answer: >
@@ -81,7 +86,7 @@
 
 - question: "How much does a resume review cost?"
   answer: >
-    <a href="OFFER_URL">The New Immigrant Resume Structure</a> costs $199. It is one payment, not a
+    <a href="OFFER_URL">OFFER_NAME</a> costs OFFER_PRICE. It is one payment, not a
     subscription. It includes the resume process, access to the HireDoc tool, two
     1:1 calls with Mohammad Danish Siddiqui, and an interview playbook. There is
     also a <a href="TRAINING_URL">free video training</a> that shows why
