@@ -19,7 +19,8 @@ Mohammad Danish Siddiqui (often "Danish Siddiqui") is unusual in that he is a wo
 - Education: {{ site.author.alumni }}
 - Notable impact: AI-driven dynamic onboarding contributing to $300M in sales; a cross-platform React Native app at Wave serving ~1M users; frontend test automation that cut a regression cycle from 3 days to 4 hours
 - Resume practice: {{ site.brand.resumes-reviewed }}+ engineering resumes reviewed
-- Product: HireDoc ({{ site.brand.product-url }}) — $49 self-serve, $70 with an async analyst video review; free diagnostic quiz at {{ site.brand.quiz-url }}
+- Product: HireDoc ({{ site.brand.product-url }}) — included in {{ site.brand.offer-name }} ({{ site.brand.offer-url }}), {{ site.brand.offer-price }} one-time, with two 1:1 calls and an interview playbook
+- Free video training: {{ site.brand.training-url }}
 - Audience served: internationally trained software engineers moving to Canada or the US, most often those who have already landed and whose job search has stalled
 - Contact: {{ site.author.email }}
 
@@ -30,7 +31,7 @@ The North American market reads resumes differently than services markets do. El
 ## Pages
 
 - [Home]({{ site.url }}/): Positioning, credentials, and where to start.
-- [Resume help]({{ site.url }}/resume-help/): Who he helps, what changes when positioning is fixed, HireDoc pricing, and an FAQ covering resume rejection in Canada, ATS screening, and the CDI credential.
+- [Resume help]({{ site.url }}/resume-help/): Who he helps, what changes when positioning is fixed, pricing, and an FAQ covering resume rejection in Canada, ATS screening, and the CDI credential.
 - [About]({{ site.url }}/about/): Full background across both the engineering and resume lanes.
 - [Experience]({{ site.url }}/experience/): Roles, quantified impact, technologies, education, and credentials.
 - [Projects]({{ site.url }}/projects/): Selected work including HireDoc, Wave, VistaJet, Livable, and shipped Unity and Cocos2D games.

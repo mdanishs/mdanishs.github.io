@@ -12,7 +12,9 @@
   Pages opt into extra nodes via front matter:
     faq: true          -> FAQPage built from _data/faq.yml
     profile-page: true -> ProfilePage
-    offers: true       -> HireDoc Product with price tiers
+
+  There is no Product node on purpose. HireDoc is a service, and Google reads
+  Product as a shop item and reports errors for a missing image and shipping.
 {%- endcomment -%}
 
 {%- assign person_id = site.url | append: "/#person" -%}
@@ -150,36 +152,10 @@
           "name": {{ item.question | jsonify }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ item.answer | strip_html | normalize_whitespace | strip | jsonify }}
+            "text": {{ item.answer | replace: 'OFFER_NAME', site.brand.offer-name | replace: 'OFFER_PRICE', site.brand.offer-price | strip_html | normalize_whitespace | strip | jsonify }}
           }
         }{% unless forloop.last %},{% endunless %}
         {%- endfor %}
-      ]
-    }{% endif %}{% if page.offers %},
-    {
-      "@type": "Product",
-      "@id": "https://hiredoc.co/#product",
-      "name": "HireDoc resume rewrite",
-      "description": "An interview-based resume rewrite for software engineers who moved to Canada or the United States. Surfaces scale, ownership, and measurable impact that a standard rewrite would miss.",
-      "brand": { "@id": "https://hiredoc.co/#organization" },
-      "url": {{ site.brand.product-url | jsonify }},
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Self-serve",
-          "price": "49",
-          "priceCurrency": "USD",
-          "url": {{ site.brand.product-url | jsonify }},
-          "availability": "https://schema.org/InStock"
-        },
-        {
-          "@type": "Offer",
-          "name": "With analyst video review",
-          "price": "70",
-          "priceCurrency": "USD",
-          "url": {{ site.brand.product-url | jsonify }},
-          "availability": "https://schema.org/InStock"
-        }
       ]
     }{% endif %}
   ]
